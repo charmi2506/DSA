@@ -1,0 +1,21 @@
+Tier 1 (Strongest)
+
+1.🥇 Event-Driven Order Processing System with Apache Kafka
+
+2.🥈 Offline Customer Support Chatbot with Ollama and Llama 3.2
+
+3.🥉 LLM-Powered Prompt Router for Intent Classification
+
+Tier 2
+1.Chrome Extension Productivity Suite
+
+2.Event-Driven User Activity Tracking Service with RabbitMQ
+
+3.High-Performance Product API with Redis Caching
+
+4.Payment Gateway with Async Processing and Webhooks
+Tier 3
+1.Job Board with Advanced Filtering
+2.Kanban Task Manager
+3.News Aggregator
+4.Portfolio Website
