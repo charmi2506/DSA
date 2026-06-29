@@ -1,0 +1,6 @@
+This video provides a troubleshooting guide for users who cannot find the fingerprint option in their phone's settings menu (0:00-0:10). The creator outlines a step-by-step process to potentially resolve this issue:
+
+Software Update (0:22-0:55): Check for and install any available system or software updates. Running an older version of the software can sometimes cause features like the fingerprint sensor to disappear.
+Reset System Settings (1:17-2:17): If the option remains missing after an update, go to your phone's settings and search for "Reset." Select "Reset system settings only" or "Reset all settings."
+Warning: Ensure you do not select "Erase all data/factory reset," as this will delete all your personal files.
+Hardware Check (2:21-2:29): If neither of the above steps works, the issue may be a hardware malfunction. In this case, the creator advises visiting a service center or a mobile repair shop to have the device inspected professionally.
